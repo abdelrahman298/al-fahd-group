@@ -9,8 +9,11 @@ import Abraj from "./../public/assets/images/11.jpg";
 
 const Partners = () => {
   return (
-    <section id="partners" className="smallPaddingYaxis px-6 md:py-24 bg-opacity-primary-color">
-      <h1 className="max-w-fit mx-auto text-6xl font-bold mb-12">
+    <section
+      id="partners"
+      className="smallPaddingYaxis px-6 md:py-24 bg-opacity-primary-color"
+    >
+      <h1 className="max-w-fit mx-auto  sectionTitleSM  md:text-6xl font-bold mb-12">
         {" "}
         شركاء النجاح
       </h1>

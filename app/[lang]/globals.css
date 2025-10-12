@@ -1,7 +1,7 @@
 @import "tailwindcss";
 @plugin "flowbite/plugin";
 @source "../node_modules/flowbite";
-  
+
 @layer theme, base, components, utilities;
 
 /* Define custom themes or layers as needed */
@@ -23,6 +23,13 @@
   .smallPaddingYaxis {
     padding-top: 4rem;
     padding-bottom: 4rem;
+  }
+
+  .sectionTitleLG {
+    font-size: 60px;
+  }
+  .sectionTitleSM {
+    font-size: 45px;
   }
 
   @variant dark {

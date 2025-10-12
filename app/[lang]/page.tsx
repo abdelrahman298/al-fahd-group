@@ -39,14 +39,14 @@ export default async function Page({
         >
           <div
             className="
-          text-[38px] flex flex-row justify-center items-center gap-[12px] font-medium    mx-auto
+          text-[30px] flex flex-col md:flex-row justify-center items-center gap-[12px] font-medium    mx-auto
           lg:flex-row  lg:text-[72px] md:font-bold"
           >
             <p className="">مجموعة الفهد </p>
 
             <p className="">للتجارة والاستثمار</p>
           </div>
-          <p className="text-3xl mt-6 md:text-[48] ">
+          <p className=" text-center text-[25px] mt-6 md:text-[48] ">
             {" "}
             ريادة مستمرة، ورؤية مستقبلية
           </p>

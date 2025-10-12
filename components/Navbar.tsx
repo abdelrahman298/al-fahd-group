@@ -21,7 +21,7 @@ const Navbar = () => {
         scrolled ? "bg-secondary-color" : "bg-opacity-secondary-navbar " // after scrolling
       }`}
     >
-      <div className="w-[100px] h-[70px] flex-none">
+      <div className=" w-[80px] md:w-[100px] h-[70px] flex-none">
         <a
           href={"/"}
           className=" flex items-center space-x-3 rtl:space-x-reverse"
@@ -102,7 +102,7 @@ const Navbar = () => {
       <div>
         <button
           className="text-white bg-primary-color hover:bg-logo  md:hidden font-medium
-           rounded-lg text-sm px-5 py-2.5 mb-2"
+           rounded-lg text-sm px-3 py-2 mb-2"
           type="button"
           data-drawer-target="drawer-example"
           data-drawer-show="drawer-example"

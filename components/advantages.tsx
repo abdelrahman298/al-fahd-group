@@ -3,14 +3,14 @@ import React from "react";
 const Advantages = () => {
   return (
     <section id="advantages" className="py-20 md:py-24 px-6">
-      <h2 className="mb-12 md:mr-7 text-5xl lg:text-6xl font-bold">
+      <h2 className="mb-12 md:mr-7 sectionTitleSM lg:text-6xl font-bold">
         الميزات التنافسية
       </h2>
 
       <div className="">
         <div
           id="advantage_item"
-          className="w-[40%] h-20 mx-auto gap-2 flex flex-row justify-center mb-3.5"
+          className="md:w-[70%] h-20 mx-auto gap-2 flex flex-row justify-center mb-3.5"
         >
           <div className=" w-[25%] h-full rounded-r-full bg-primary-color flex justify-center items-center text-4xl md:text-6xl font-bold">
             1
@@ -21,7 +21,7 @@ const Advantages = () => {
         </div>{" "}
         <div
           id="advantage_item"
-          className="w-[40%] h-20 mx-auto gap-2 flex flex-row justify-center mb-3.5"
+          className="md:w-[70%] h-20 mx-auto gap-2 flex flex-row justify-center mb-3.5"
         >
           <div className=" w-[25%] h-full rounded-r-full bg-primary-color flex justify-center items-center text-4xl md:text-6xl font-bold">
             2
@@ -32,7 +32,7 @@ const Advantages = () => {
         </div>{" "}
         <div
           id="advantage_item"
-          className="w-[40%] h-20 mx-auto gap-2 flex flex-row justify-center mb-3.5"
+          className="md:w-[70%] h-20 mx-auto gap-2 flex flex-row justify-center mb-3.5"
         >
           <div className=" w-[25%] h-full rounded-r-full bg-primary-color flex justify-center items-center text-4xl md:text-6xl font-bold">
             3
@@ -43,7 +43,7 @@ const Advantages = () => {
         </div>{" "}
         <div
           id="advantage_item"
-          className="w-[40%] h-20 mx-auto gap-2 flex flex-row justify-center mb-3.5"
+          className="md:w-[70%] h-20 mx-auto gap-2 flex flex-row justify-center mb-3.5"
         >
           <div className=" w-[25%] h-full rounded-r-full bg-primary-color flex justify-center items-center text-4xl md:text-6xl font-bold">
             4
@@ -54,7 +54,7 @@ const Advantages = () => {
         </div>{" "}
         <div
           id="advantage_item"
-          className="w-[40%] h-20 mx-auto gap-2 flex flex-row justify-center mb-3.5"
+          className="md:w-[70%] h-20 mx-auto gap-2 flex flex-row justify-center mb-3.5"
         >
           <div className=" w-[25%] h-full rounded-r-full bg-primary-color flex justify-center items-center text-4xl md:text-6xl font-bold">
             5
