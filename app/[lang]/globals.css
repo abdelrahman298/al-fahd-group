@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@plugin "flowbite/plugin";
+@source "../node_modules/flowbite";
+  
+@layer theme, base, components, utilities;
+
+/* Define custom themes or layers as needed */
+@theme {
+  --color-logo: #e2b04f;
+  --color-primary-color: #dd8e29;
+  --color-opacity-primary-color: #dd8e2924;
+  --color-secondary-color: #303135;
+  --color-opacity-secondary-navbar: #303136cc;
+  --color-opacity-secondary-hero: #3031356b;
+}
+
+/* Optional: define dark mode variants using postcss-preset-mantine mixins */
+@layer base {
+  .container {
+    @apply mx-auto px-2; /* centers + side padding */
+  }
+
+  .smallPaddingYaxis {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+
+  @variant dark {
+    @theme {
+      --color-primary: #818cf8; /* lighter indigo for dark mode */
+    }
+  }
+}
